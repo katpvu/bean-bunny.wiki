@@ -5,7 +5,8 @@ Welcome to the bean-bunny wiki!
 [BeanBunny Heroku]() 
 
 + [[MVP List|MVP List]]
-+ [Database Schema]() 
-+ [Sample State]()
-+ [Frontend Routes and Components]()
-+ [Backend Routes]()
++ [[Database Schema|Database Schema]]
++ [[Sample State|Sample State]]
++ [[Frontend Routes and Components|Frontend Routes and Components]]
++ [[Backend Routes]]
+
