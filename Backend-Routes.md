@@ -27,5 +27,6 @@
 + `GET /api/businesses` - returns all businesses for given location
 + `GET /api/businesses/:id` - returns a business page to user
 + `POST /api/businesses` - creates a business page (automated)
-+ `PATCH /api/businesses` - updates a business page (when user creates a rating, the average rating is calculated and updated)
-+ `DELETE /api/businesses` - removes a business
++ `PATCH /api/businesses/:id` - updates a business page (when user creates a rating, the average rating is calculated and updated)
++ `DELETE /api/businesses/:id` - removes a business
+> Note: would like to use yelp api to pull business info based on two queries: location and keyword "coffee shop"
