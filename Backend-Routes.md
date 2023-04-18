@@ -16,7 +16,7 @@
 + `GET /api/list_items` - returns all list items for a specific list (sorted by rated (not unrated) then highest rating to lowest rating)
 + `POST /api/list_items` - add a list item (business page) onto a list
 + `DELETE /api/list_items/:id` - remove list item from a list
-Note: would like to add filter system so user can choose to view rated/unrated businesses they have saved
+> Note: would like to add filter system so user can choose to view rated/unrated businesses they have saved in a list
 
 ## `ratings`
 + `POST /api/ratings` - create a rating for a business page (out of 5, optional comment)
