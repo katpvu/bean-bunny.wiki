@@ -35,7 +35,7 @@
 + `list_id` references `lists`
 + `business_id` references `business`
 + `belongs_to list`
-+ index on `[:list_id, :user_id], unique: true`
++ index on `[:list_id, :business_id], unique: true` (business can only be added to a list once)
 
 ## `ratings`
 | column name   | data type | details                        |
