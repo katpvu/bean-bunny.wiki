@@ -29,6 +29,7 @@
 | `id`          | bigint    | not null, primary key          |
 | `business_id` | integer   | not null, indexed, foreign_key |
 | `list_id`     | integer   | not null, indexed, foreign_key |
+| `rated`       | boolean   | not null, default: false       |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 + `list_id` references `lists`
