@@ -1,27 +1,28 @@
 ### `/`
-+ `SearchForm`
-+ `ListIndex`
-  + `ListIndexItem`
++ `SearchForm` - user can enter city location 
++ `ListIndex` - users can see list of created lists
+  + `ListIndexItem` - when selecting and expanding a list, users can see contents of list
 
 ### `/login`
-+ `SessionForm`
++ `SessionForm` - log in form
 
 ### `/signup`
-+ `SessionForm`
++ `SessionForm` - sign up form 
 
-### `/lists`
-+ `ListIndex`
-  + `ListIndexItem`
+### `/lists` - (may be redundant because already on `/`?)
++ `ListIndex` - users can see list of created lists
+  + `ListIndexItem` - when selecting and expanding a list, users can see contents of list (`/lists/:id`)
 
 ### `/lists/:id` or `/lists/:listName`
-+ `ListItemIndex`
-  + `BusinessItem`
++ `ListItemIndex` - displaying all list items (business)
+  + `BusinessItem` - ListItemIndex contains a BusinessItem (links to business page)
+    + `RatingForm` or `RatingShow` dependent on rated attribute value (each business item contains either a rating form or show)
 
 ### `/lists/new`
-+ `ListForm`
++ `ListForm` - users can create a new list (enter a title for a list)
 
 ### `/lists/:listId/edit`
-+ `ListForm`
++ `ListForm` - users can remove items from a list
 
 ### `/coffeeShop/:businessId`
-+ `BusinessShow`
++ `BusinessShow`- users can see information about a business
