@@ -1,4 +1,5 @@
-BeanBunny is a Beli app clone 
+BeanBunny is a Beli app clone. Users entering a location in the search bar will result in rendering a list of local coffee shops. Users can click the one of the list items to view the business page. Users are able to bookmark a business to a list from the search results and/or the business show page. Users are also able to create reviews for a business. Reviews include a rating from 1-5 and an optional comment. All of the users ratings for a business is averaged and then updated and displayed in the business page. The business page will also contain a rating fetched from Yelp to compare Bean Bunny user's ratings versus Yelp ratings.
+
 ### 1. Hosting
 
 ### 2. User Authentication
