@@ -29,7 +29,6 @@
 | `id`          | bigint    | not null, primary key          |
 | `business_id` | integer   | not null, indexed, foreign_key |
 | `list_id`     | integer   | not null, indexed, foreign_key |
-| `rated`       | boolean   | not null, default: false       |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 + `list_id` references `lists`
@@ -51,6 +50,7 @@
 + `belongs_to business`
 + `user_id` references `users`
 + `business_id` references `businesses`
++ index on `[:user_id, :business_id], unique: true` (user can only review a business once)
 
 ## `businesses`
 | column name      | data type | details               |
@@ -61,6 +61,8 @@
 | `address`        | string    | not null              |
 | `yelp_rating`    | integer   | not null              |
 | `bean_rating`    | integer   |                       |
+| `lat`            | float     | not null              |
+| `lng`            | float     | not null              |
 | `created_at`     | datetime  | not null              |
 | `updated_at`     | datetime  | not null              |
 + `has_many ratings`
