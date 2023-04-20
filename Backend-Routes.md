@@ -2,6 +2,7 @@
 + `POST /api/users` - sign up
 
 ## `session`
++ `GET /api/session` - retrieve session info 
 + `POST /api/session` - log in
 + `DELETE /api/session` - log out
 
