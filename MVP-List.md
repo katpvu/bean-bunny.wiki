@@ -20,6 +20,6 @@ BeanBunny is a Beli app clone
 
 ### 6. Business Page
 * Users are able to see a snippet of the business name and rating when selecting from the map, but can click a button to expand the selection to view the full business page.
-* Will include: business name, images from BeanBunny users, yelp/google rating + Bean rating (average rating for a business based on BeanBunny user ratings on the app), address, business hours, button to favorite and/or add to a list.
+* Will include: business name, images from BeanBunny users, yelp/google rating + Bean rating (average rating for a business based on BeanBunny user ratings on the app), address, business hours, button to rate and/or add to a list.
 
 ### 7. Production README
