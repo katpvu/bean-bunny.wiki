@@ -22,7 +22,7 @@
 | `updated_at`  | datetime  | not null                       |
 + `belongs_to user`
 + `has_many list_items`
-+ index on `[:user_id, :title], unique: true` (user can only have 1 list of that title - titles are automatically generated when a user adds a business from a city for the first time.)
++ index on `[:user_id, :title], unique: true` (user can only have 1 list of that title)
 
 ## `list_items`
 | column name        | data type | details                        |
