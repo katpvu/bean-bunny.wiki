@@ -42,6 +42,7 @@
 | `id`               | bigint    | not null, primary key          |
 | `user_id`          | integer   | not null, indexed, foreign key |
 | `business_yelp_id` | string    | not null, indexed              |
+| `business_id`      | integer   | not null, indexed, foreign key |
 | `rating`           | integer   | not null                       |
 | `comment`          | string    |                                |
 | `created_at`       | datetime  | not null                       |
@@ -51,16 +52,10 @@
 + index on `[:user_id, :business_id], unique: true` (user can only review a business once)
 
 ## `businesses`
-| column name      | data type | details               |
-|------------------|-----------|-----------------------|
-| `id`             | bigint    | not null, primary key |
-| `name`           | string    | not null              |
-| `business_hours` | string    | not null              |
-| `address`        | string    | not null              |
-| `yelp_rating`    | integer   | not null              |
-| `bean_rating`    | integer   |                       |
-| `lat`            | float     | not null              |
-| `lng`            | float     | not null              |
-| `created_at`     | datetime  | not null              |
-| `updated_at`     | datetime  | not null              |
+| column name        | data type | details               |
+|--------------------|-----------|-----------------------|
+| `id`               | bigint    | not null, primary key |
+| `business_yelp_id` | string    | not null, indexed     |
+| `created_at`       | datetime  | not null              |
+| `updated_at`       | datetime  | not null              |
 + `has_many ratings`
