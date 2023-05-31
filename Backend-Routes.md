@@ -10,7 +10,7 @@
 + `POST /api/lists` - create a list (title: city location)
 + `GET /api/lists` - returns all lists for current user
 + `GET /api/lists/:id` - returns specified list
-+ `PATCH /api/lists/:id` - edit a list (title of list)
++ `GET /api/lists/title/:title` - fetches list by title
 + `DELETE /api/lists/:id` - remove a list 
 
 ## `list_items`
@@ -20,6 +20,7 @@
 > Note: would like to add filter system so user can choose to view rated/unrated businesses they have saved in a list
 
 ## `ratings`
++ `GET /api/ratings` - returns all ratings
 + `POST /api/ratings` - create a rating for a business page (out of 5, optional comment)
 + `DELETE /api/ratings/:id` - remove a rating for a business page
 + `PATCH /api/ratings/:id` - edit a rating
@@ -28,6 +29,8 @@
 + `GET /api/businesses` - returns all businesses for given location
 + `GET /api/businesses/:id` - returns a business page to user
 + `POST /api/businesses` - creates a business page (automated)
-+ `PATCH /api/businesses/:id` - updates a business page (when user creates a rating, the average rating is calculated and updated)
-+ `DELETE /api/businesses/:id` - removes a business
 > Note: would like to use yelp api to pull business info based on two queries: location and keyword "coffee shop" (https://docs.developer.yelp.com/docs/fusion-intro)
+
+## `searches`
++ `POST /api/searches` - if city location exists in database, redirect to business index action. If does not exist, make API call to yelp to pull 20 businesses with the query params. For each business, create new business object and persist into database.
++ `GET /api/searches/recs/:business_yelp_id` - returns 3 random coffee shop recommendations based on the current business show page information
