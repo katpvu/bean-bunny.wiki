@@ -18,11 +18,17 @@
   + `BusinessItem` - ListItemIndex contains a BusinessItem (links to business page)
     + `RatingForm` or `RatingShow` dependent on rated attribute value (each business item contains either a rating form or show)
 
-### `/lists/new`
-+ `ListForm` - users can create a new list (enter a title for a list)
+### `/search` & `/search/query`
++ `SearchPage`
+  + `SearchBar`- input field for users to enter a location
+  + `SearchResults` - search results upon search submission
 
-### `/lists/:listId/edit`
-+ `ListForm` - users can remove items from a list
 
-### `/coffeeShop/:businessId`
+
+### `/businesses/:businessId`
 + `BusinessShow`- users can see information about a business
+  + `RatingsIndex` - displays all ratings for business
+  + `RatingForm` - allows users to rate a business
+  + `SaveButton` - users can save/unsave business into a collection
+  + `RecsPanel` - links to other coffee shops within the city
+ 
