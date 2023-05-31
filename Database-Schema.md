@@ -52,10 +52,19 @@
 + index on `[:user_id, :business_id], unique: true` (user can only review a business once)
 
 ## `businesses`
-| column name        | data type | details               |
-|--------------------|-----------|-----------------------|
-| `id`               | bigint    | not null, primary key |
-| `business_yelp_id` | string    | not null, indexed     |
-| `created_at`       | datetime  | not null              |
-| `updated_at`       | datetime  | not null              |
+| column name              | data type | details               |
+|--------------------------|-----------|-----------------------|
+| `id`                     | bigint    | not null, primary key |
+| `business_yelp_id`       | string    | not null, indexed     |
+| `image_url`              | string    | not null              |
+| `name`                   | string    | not null              |
+| `yelp_rating`            | float     | not null              |
+| `location`               | json      | not null, default: {} |
+| `coordinates`            | json      | not null, default: {} |
+| `additional_photos_urls` | text      | not null, default: [] |
+| `price`                  | string    |                       |
+| `hours`                  | json      | default: {}           |
+| `phone_number`           | string    |                       |
+| `created_at`             | datetime  | not null              |
+| `updated_at`             | datetime  | not null              |
 + `has_many ratings`
